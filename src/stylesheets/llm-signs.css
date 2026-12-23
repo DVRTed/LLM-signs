@@ -1,0 +1,48 @@
+@import "codex-color-tokens.css";
+
+.check-llm-signs {
+  margin-bottom: 16px;
+  padding: 16px;
+  color: var(--cls-color-base);
+  background-color: var(--cls-background-color-base);
+  border: 1px solid var(--cls-border-color-subtle);
+  border-radius: var(--border-radius-base, 2px);
+}
+
+.cls-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.cls-message {
+  margin-top: 12px;
+}
+
+.cls-group {
+  margin-top: 16px;
+}
+
+.cls-group-title {
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.cls-accordions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cls-accordion-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.cls-empty {
+  color: var(--cls-color-subtle);
+  font-size: 0.9em;
+}
