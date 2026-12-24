@@ -1,5 +1,11 @@
 // {{Wikipedia:USync |repo=https://github.com/DVRTed/LLM-signs |ref=refs/heads/production |path=changelog.js}}
 /* <nowiki>
+== 1.1.1 (2026-12-24) ==
+
+=== Bug Fixes ===
+
+* '''paste-check:''' add missing Tags column ([https://github.com/DVRTed/LLM-signs/commit/303573a5c22de5f5eabaa16fbd7b4c9f20d271af 303573a])
+
 == 1.1.0 (2026-12-24) ==
 
 === Features ===
