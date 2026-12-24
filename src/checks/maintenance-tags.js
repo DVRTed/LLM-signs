@@ -18,7 +18,7 @@ const MAINTENANCE_TEMPLATES = [
   "multiple issues",
   "uncategori[sz]ed",
   "improve categories",
-  "more citations needed",
+  "more citations needed( section|)",
   "refimprove",
   "primary sources",
   "no footnotes",
