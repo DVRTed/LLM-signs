@@ -1,5 +1,11 @@
 // {{Wikipedia:USync |repo=https://github.com/DVRTed/LLM-signs |ref=refs/heads/production |path=changelog.js}}
 /* <nowiki>
+== 1.1.0 (2026-12-24) ==
+
+=== Features ===
+
+* '''maintenance-tags:''' add "more citations needed section" ([https://github.com/DVRTed/LLM-signs/commit/54da8b4da93b38cb50daaa28fd28aa8974e9b638 54da8b4])
+
 == 1.0.0 (2026-12-24) ==
 
 === Features ===
