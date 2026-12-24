@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/DVRTed/LLM-signs/compare/v1.1.0...v1.1.1) (2026-12-24)
+
+
+### Bug Fixes
+
+* **paste-check:** add missing Tags column ([303573a](https://github.com/DVRTed/LLM-signs/commit/303573a5c22de5f5eabaa16fbd7b4c9f20d271af))
+
 ## [1.1.0](https://github.com/DVRTed/LLM-signs/compare/v1.0.0...v1.1.0) (2026-12-24)
 
 
