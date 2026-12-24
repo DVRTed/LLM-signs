@@ -11,33 +11,26 @@
   --cls-color-progressive: var(--color-progressive, #36c);
   --cls-color-destructive: var(--color-destructive, #bf3c2c);
   --cls-color-success: var(--color-success, #177860);
+  --cls-color-warning: var(--color-warning, #ab7d03);
   --cls-color-inverted: var(--color-inverted, #fff);
 
   --cls-border-color-base: var(--border-color-base, #a2a9b1);
   --cls-border-color-subtle: var(--border-color-subtle, #c8ccd1);
   --cls-border-color-muted: var(--border-color-muted, #dadde3);
+  --cls-border-color-warning: var(--border-color-warning, #ab7d03);
 
   --cls-background-color-base: var(--background-color-base, #fff);
   --cls-background-color-neutral: var(--background-color-neutral, #f8f9fa);
-  --cls-background-color-interactive-subtle: var(
-    --background-color-interactive-subtle,
-    #f8f9fa
-  );
-  --cls-background-color-progressive: var(
-    --background-color-progressive,
-    #36c
-  );
-  --cls-background-color-progressive-subtle: var(
-    --background-color-progressive-subtle,
-    #e8eeff
-  );
-  --cls-background-color-success-subtle: var(
-    --background-color-success-subtle,
-    #dff2eb
-  );
-  --cls-background-color-destructive-subtle: var(
-    --background-color-destructive-subtle,
-    #ffe9e5
-  );
+  --cls-background-color-interactive-subtle: var(--background-color-interactive-subtle,
+      #f8f9fa);
+  --cls-background-color-progressive: var(--background-color-progressive,
+      #36c);
+  --cls-background-color-progressive-subtle: var(--background-color-progressive-subtle,
+      #e8eeff);
+  --cls-background-color-success-subtle: var(--background-color-success-subtle,
+      #dff2eb);
+  --cls-background-color-destructive-subtle: var(--background-color-destructive-subtle,
+      #ffe9e5);
+  --cls-background-color-warning-subtle: var(--background-color-warning-subtle,
+      #fef6e7);
 }
-

@@ -51,7 +51,7 @@ jobs:
         run: |
           artifact_dir="$(mktemp -d)"
           if [ -n "$VERSION" ]; then
-            commit_message="v$VERSION (see [[User:DVRTed/LLM-signs/Changelog#v$VERSION]])"
+            commit_message="v$VERSION (see [[User:DVRTed/llm-signs/Changelog#v$VERSION]])"
           else
             commit_message="unknown version"
           fi

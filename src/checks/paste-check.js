@@ -1,9 +1,15 @@
-import { api, format_date, rev_url, user_name } from "../shared.js";
+import {
+  api,
+  format_date,
+  get_date_range_bounds,
+  rev_target,
+  rev_url,
+  user_name,
+} from "../shared.js";
 
 const COLUMNS = [
-  { id: "title", label: "Page" },
-  { id: "tags", label: "Tags" },
-  { id: "timestamp", label: "Date" },
+  { id: "title", label: "Page diff/log" },
+  { id: "tags", label: "Date" },
 ];
 
 const PASTE_CHECK_TAGS = [
@@ -14,7 +20,9 @@ const PASTE_CHECK_TAGS = [
 ];
 const PASTE_CHECK_LIMIT = 50;
 
-export async function check_paste_tags() {
+export async function check_paste_tags(range) {
+  const bounds = get_date_range_bounds(range);
+
   const results = await Promise.all(
     PASTE_CHECK_TAGS.map((tag) =>
       api.get({
@@ -24,7 +32,8 @@ export async function check_paste_tags() {
         uctag: tag,
         uclimit: PASTE_CHECK_LIMIT,
         ucprop: "title|timestamp|ids|sizediff|tags",
-        formatversion: 2,
+        ...(bounds.end_iso ? { ucstart: bounds.end_iso } : {}),
+        ...(bounds.start_iso ? { ucend: bounds.start_iso } : {}),
       }),
     ),
   );
@@ -45,13 +54,14 @@ export async function check_paste_tags() {
     return {
       title: c.title,
       url: rev_url(c),
+      title_wikitext: `[[${rev_target(c)}|${c.title}]]`,
       timestamp: format_date(c.timestamp),
       tags,
     };
   });
 
   return {
-    label: "Edit Check paste and other slop tags",
+    label: "LLM Paste check and other slop tags",
     count: paste_hits.length,
     columns: COLUMNS,
     rows,

@@ -12,4 +12,3 @@ if (
     create_app(LlmSignsApp, content);
   }
 }
-
