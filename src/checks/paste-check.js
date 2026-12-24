@@ -9,7 +9,8 @@ import {
 
 const COLUMNS = [
   { id: "title", label: "Page diff/log" },
-  { id: "tags", label: "Date" },
+  { id: "tags", label: "Tags" },
+  { id: "timestamp", label: "Date" },
 ];
 
 const PASTE_CHECK_TAGS = [
