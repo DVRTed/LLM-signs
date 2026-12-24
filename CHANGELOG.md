@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/DVRTed/LLM-signs/compare/v1.0.0...v1.1.0) (2026-12-24)
+
+
+### Features
+
+* **maintenance-tags:** add "more citations needed section" ([54da8b4](https://github.com/DVRTed/LLM-signs/commit/54da8b4da93b38cb50daaa28fd28aa8974e9b638))
+
 ## [1.0.0](https://github.com/DVRTed/LLM-signs/compare/v0.1.0...v1.0.0) (2026-12-24)
 
 
