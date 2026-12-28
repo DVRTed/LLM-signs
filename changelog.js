@@ -1,5 +1,11 @@
 // {{Wikipedia:USync |repo=https://github.com/DVRTed/LLM-signs |ref=refs/heads/production |path=changelog.js}}
 /* <nowiki>
+== 1.2.0 (2026-12-28) ==
+
+=== Features ===
+
+* '''edit-timing:''' flag big edits by bytes per minute ([https://github.com/DVRTed/LLM-signs/commit/1a1294a8531f440357e178956b83e652d543c518 1a1294a])
+
 == 1.1.1 (2026-12-24) ==
 
 === Bug Fixes ===
