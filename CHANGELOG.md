@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.0](https://github.com/DVRTed/LLM-signs/compare/v1.1.1...v1.2.0) (2026-12-28)
+
+
+### Features
+
+* **edit-timing:** flag big edits by bytes per minute ([1a1294a](https://github.com/DVRTed/LLM-signs/commit/1a1294a8531f440357e178956b83e652d543c518))
+
 ## [1.1.1](https://github.com/DVRTed/LLM-signs/compare/v1.1.0...v1.1.1) (2026-12-24)
 
 
