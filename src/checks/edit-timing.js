@@ -9,7 +9,7 @@ import {
 
 const TIMING_LOOKUP_LIMIT = 50;
 const EDIT_TIMING_MIN_BYTES = 200;
-const EDITS_TOO_CLOSE_SECONDS = 60;
+const MAX_BYTES_PER_MINUTE = 500;
 
 const COLUMNS = [
   { id: "title", label: "First edit" },
@@ -41,7 +41,9 @@ export async function check_edit_timing(range) {
     const earlier = timing_edits[i + 1];
     const seconds =
       (new Date(later.timestamp) - new Date(earlier.timestamp)) / 1000;
-    if (seconds < EDITS_TOO_CLOSE_SECONDS) {
+
+    const bytes_per_minute = later.sizediff / (Math.max(seconds, 1) / 60);
+    if (bytes_per_minute >= MAX_BYTES_PER_MINUTE) {
       rows.push({
         title: earlier.title,
         url: rev_url(earlier),
