@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.0](https://github.com/DVRTed/LLM-signs/compare/v1.2.0...v1.3.0) (2027-01-02)
+
+
+### Features
+
+* **talk-signs:** search all user talk subpages ([273f439](https://github.com/DVRTed/LLM-signs/commit/273f439451db0098a728bbb7f42930865f1aa655))
+
 ## [1.2.0](https://github.com/DVRTed/LLM-signs/compare/v1.1.1...v1.2.0) (2026-12-28)
 
 
