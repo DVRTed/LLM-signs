@@ -1,5 +1,11 @@
 // {{Wikipedia:USync |repo=https://github.com/DVRTed/LLM-signs |ref=refs/heads/production |path=changelog.js}}
 /* <nowiki>
+== 1.3.0 (2027-01-02) ==
+
+=== Features ===
+
+* '''talk-signs:''' search all user talk subpages ([https://github.com/DVRTed/LLM-signs/commit/273f439451db0098a728bbb7f42930865f1aa655 273f439])
+
 == 1.2.0 (2026-12-28) ==
 
 === Features ===
